@@ -1,9 +1,7 @@
-## Layout, typography, colour, images, icons, forms, buttons and data
+Instruktioner för layout, typografi, färger, bilder, ikoner, formulär, knappar och data.
 
-## Looking for the styles?
-
-## Letar du efter HTML:en?
-Använd ditt pekdon för att aktivera den länk ovan som leder till kod-magasinet.
+## Letar du efter koden (HTML och CSS)?
+Se [källkoden som tillhör denna guide](/KungBib/frontend-guide).
 
 ## 1. Layout
 ### Mellanrum
