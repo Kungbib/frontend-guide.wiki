@@ -64,3 +64,11 @@ Ha bra kontrast. Se nedanstående variabler.
 ### Saker under kb.se-subdomäner
 ### Saker på kb.se
 ### Skapa alpha- och beta-banners
+
+## 10. Användningsfall
+### Alla sidor
+Se [#sidhuvud] och [#sidfot].
+### Startsidor
+### Sökning
+#### Sökformulär
+#### Träfflistor
