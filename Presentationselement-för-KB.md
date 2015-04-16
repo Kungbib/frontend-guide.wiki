@@ -67,7 +67,7 @@ Ha bra kontrast. Se nedanstående variabler.
 
 ## 10. Användningsfall
 ### Alla sidor
-Se [#sidhuvud] och [#sidfot].
+Ange logga i [sidhuvud](#sidhuvud) och kontakt i [sidfot](#sidfot).
 ### Startsidor
 ### Sökning
 #### Sökformulär
