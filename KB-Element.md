@@ -1,6 +1,9 @@
 ## Layout, typography, colour, images, icons, forms, buttons and data
 ## Looking for the styles?
-## Looking for the HTML?
+
+## Letar du efter HTML:en?
+Använd ditt pekdon för att aktivera den länk ovan som leder till kod-magasinet.
+
 ## 1. Layout
 ### Spacing
 ### Grid unit proportions
