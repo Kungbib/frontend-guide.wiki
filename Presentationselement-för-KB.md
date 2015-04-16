@@ -45,9 +45,9 @@ Ha bra kontrast. Se nedanstående variabler.
 ### Formulärfält
 ### Fältgrupper och instruktioner
 ### Formulärfokustillstånd
-### Avståmd mellan formulärelement
-### Hint text
-### Drop-down lists
+### Avstånd mellan formulärelement
+### Hjälptext
+### Drop-down-listor
 ### Radio-knappar
 ### Checkboxar
 ### Inset formulärelement
