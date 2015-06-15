@@ -31,6 +31,7 @@ Ha bra kontrast. Se nedanstående variabler.
 ### Statusfärger
 ### Gråskalepalett
 ### Utökad palett
+beskrivning
 
 ## 4. Ikoner och bilder
 ### Ikoner
