@@ -1,4 +1,4 @@
-Instruktioner för layout, typografi, färger, bilder, ikoner, formulär, knappar och data. Observera att guiden är under utveckling och inte ska användas än.
+Instruktioner för layout, typografi, färger, bilder, ikoner, formulär, knappar och data. Observera att guiden är under utveckling och inte ska användas än.!
 
 ## Letar du efter koden (HTML och CSS)?
 Se [källkoden som tillhör denna guide](/KungBib/frontend-guide).
